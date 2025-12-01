@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <size android:width="72dp" android:height="72dp" />
+            <solid android:color="#0D1724" />
+            <stroke
+                android:width="2dp"
+                android:color="@color/home_primary_teal" />
+            <padding android:top="12dp" android:bottom="12dp" android:left="12dp" android:right="12dp" />
+        </shape>
+    </item>
+</selector>
+

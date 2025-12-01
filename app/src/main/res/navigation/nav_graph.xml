@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.example.adaptivecopilot.ui.splash.SplashFragment"
+        android:label="Splash" />
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.adaptivecopilot.ui.home.HomeFragment"
+        android:label="Home">
+        <action
+            android:id="@+id/action_home_to_monitoring"
+            app:destination="@id/monitoringFragment" />
+        <action
+            android:id="@+id/action_home_to_calibration"
+            app:destination="@id/calibrationFragment" />
+        <action
+            android:id="@+id/action_home_to_breathing"
+            app:destination="@id/breathingFragment" />
+        <action
+            android:id="@+id/action_home_to_summary"
+            app:destination="@id/summaryFragment" />
+        <action
+            android:id="@+id/action_home_to_settings"
+            app:destination="@id/settingsFragment" />
+        <action
+            android:id="@+id/action_home_to_analytics"
+            app:destination="@id/analyticsFragment" />
+        <action
+            android:id="@+id/action_home_to_tools"
+            app:destination="@id/toolsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/monitoringFragment"
+        android:name="com.example.adaptivecopilot.ui.monitoring.MonitoringFragment"
+        android:label="Monitoring">
+        <action
+            android:id="@+id/action_monitoringFragment_to_summaryFragment"
+            app:destination="@id/summaryFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/calibrationFragment"
+        android:name="com.example.adaptivecopilot.ui.calibration.CalibrationFragment"
+        android:label="Calibration" />
+
+    <fragment
+        android:id="@+id/breathingFragment"
+        android:name="com.example.adaptivecopilot.ui.breathing.BreathingFragment"
+        android:label="Breathing" />
+
+    <fragment
+        android:id="@+id/summaryFragment"
+        android:name="com.example.adaptivecopilot.ui.summary.SummaryFragment"
+        android:label="Summary">
+        <argument
+            android:name="durationMinutes"
+            app:argType="integer"
+            android:defaultValue="0" />
+        <argument
+            android:name="alertsCount"
+            app:argType="integer"
+            android:defaultValue="0" />
+        <argument
+            android:name="avgRiskPercent"
+            app:argType="integer"
+            android:defaultValue="0" />
+        <argument
+            android:name="maxRiskPercent"
+            app:argType="integer"
+            android:defaultValue="0" />
+        <argument
+            android:name="drowsySeconds"
+            app:argType="integer"
+            android:defaultValue="0" />
+        <argument
+            android:name="veryDrowsySeconds"
+            app:argType="integer"
+            android:defaultValue="0" />
+        <argument
+            android:name="highRiskEvents"
+            app:argType="integer"
+            android:defaultValue="0" />
+        <argument
+            android:name="yawnCount"
+            app:argType="integer"
+            android:defaultValue="0" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.example.adaptivecopilot.ui.history.HistoryFragment"
+        android:label="History">
+        <action
+            android:id="@+id/action_historyFragment_to_sessionDetailFragment"
+            app:destination="@id/sessionDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/sessionDetailFragment"
+        android:name="com.example.adaptivecopilot.ui.sessiondetail.SessionDetailFragment"
+        android:label="Session Detail">
+        <argument
+            android:name="sessionId"
+            app:argType="long" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.adaptivecopilot.ui.settings.SettingsFragment"
+        android:label="Settings" />
+
+    <fragment
+        android:id="@+id/toolsFragment"
+        android:name="com.example.adaptivecopilot.ui.tools.ToolsFragment"
+        android:label="Tools">
+        <action
+            android:id="@+id/action_toolsFragment_to_breathingFragment"
+            app:destination="@id/breathingFragment" />
+        <action
+            android:id="@+id/action_toolsFragment_to_calibrationFragment"
+            app:destination="@id/calibrationFragment" />
+        <action
+            android:id="@+id/action_toolsFragment_to_summaryFragment"
+            app:destination="@id/summaryFragment" />
+        <action
+            android:id="@+id/action_toolsFragment_to_monitoringFragment"
+            app:destination="@id/monitoringFragment" />
+        <action
+            android:id="@+id/action_toolsFragment_to_settingsFragment"
+            app:destination="@id/settingsFragment" />
+        <action
+            android:id="@+id/action_toolsFragment_to_analyticsFragment"
+            app:destination="@id/analyticsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/analyticsFragment"
+        android:name="com.example.adaptivecopilot.ui.analytics.AnalyticsFragment"
+        android:label="Analytics" />
+
+    <fragment
+        android:id="@+id/routeSafetyFragment"
+        android:name="com.example.adaptivecopilot.ui.safety.RouteSafetyFragment"
+        android:label="Route Safety" />
+
+</navigation>
+

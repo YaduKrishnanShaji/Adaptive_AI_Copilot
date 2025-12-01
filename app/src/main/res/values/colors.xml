@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core palette -->
+    <color name="color_background_primary">#050812</color>
+    <color name="color_background_elevated">#060A16</color>
+    <color name="color_neon_teal">#00F6FF</color>
+    <color name="color_neon_teal_soft">#00D1C7</color>
+    <color name="color_primary_gradient_start">#00F6FF</color>
+    <color name="color_primary_gradient_end">#008BFF</color>
+    <color name="color_danger_red">#FF3366</color>
+    <color name="color_safe_green">#00FFAA</color>
+    <color name="color_warning_amber">#FFC857</color>
+    <color name="color_text_primary">#FFFFFFFF</color>
+    <color name="color_text_secondary">#9CA3AF</color>
+    <color name="color_divider">#1F2933</color>
+    <color name="color_surface_border">#1F2933</color>
+    <color name="color_background_overlay">#0B1224</color>
+    <color name="color_glow_teal">#5520E5FF</color>
+
+    <!-- Legacy aliases (keep existing references working) -->
+    <color name="home_background">@color/color_background_primary</color>
+    <color name="home_card_background">@color/color_background_elevated</color>
+    <color name="home_card_secondary">@color/color_background_elevated</color>
+    <color name="home_primary_teal">@color/color_neon_teal</color>
+    <color name="home_primary_blue">@color/color_primary_gradient_end</color>
+    <color name="home_text_primary">@color/color_text_primary</color>
+    <color name="home_text_secondary">@color/color_text_secondary</color>
+    <color name="home_accent_safe">@color/color_safe_green</color>
+    <color name="home_button_shadow">@color/color_glow_teal</color>
+
+    <!-- Monitoring / status colors -->
+    <color name="monitoring_status_safe">@color/color_safe_green</color>
+    <color name="monitoring_status_warning">@color/color_warning_amber</color>
+    <color name="monitoring_status_high">@color/color_danger_red</color>
+    <color name="monitoring_glow_outer">#122532</color>
+    <color name="monitoring_glow_inner">#08111A</color>
+    <color name="monitoring_risk_meter">@color/color_neon_teal</color>
+    <color name="monitoring_risk_track">@color/color_divider</color>
+    <color name="monitoring_focus_ok">@color/color_safe_green</color>
+    <color name="monitoring_focus_issue">#FF9D7E</color>
+    <color name="monitoring_button_end">@color/color_danger_red</color>
+</resources>

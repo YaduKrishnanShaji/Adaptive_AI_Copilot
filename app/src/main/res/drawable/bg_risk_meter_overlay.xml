@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer glow ring -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:centerColor="@android:color/transparent"
+                android:endColor="@android:color/transparent"
+                android:startColor="#2200F6FF"
+                android:type="radial"
+                android:gradientRadius="280dp" />
+        </shape>
+    </item>
+    <!-- Inner holographic ring -->
+    <item
+        android:bottom="12dp"
+        android:left="12dp"
+        android:right="12dp"
+        android:top="12dp">
+        <shape android:shape="oval">
+            <solid android:color="@android:color/transparent" />
+            <stroke
+                android:width="1.5dp"
+                android:color="#4400F6FF" />
+        </shape>
+    </item>
+    <!-- Subtle inner glow -->
+    <item
+        android:bottom="20dp"
+        android:left="20dp"
+        android:right="20dp"
+        android:top="20dp">
+        <shape android:shape="oval">
+            <gradient
+                android:centerColor="#1100F6FF"
+                android:endColor="@android:color/transparent"
+                android:type="radial"
+                android:gradientRadius="200dp" />
+        </shape>
+    </item>
+</layer-list>
+

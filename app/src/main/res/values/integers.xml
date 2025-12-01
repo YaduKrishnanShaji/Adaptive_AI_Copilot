@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="pulse_animation_duration">2200</integer>
+    <integer name="entry_animation_duration">550</integer>
+    <integer name="entry_animation_stagger">120</integer>
+</resources>
+

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Switching back to MaterialComponents to satisfy MaterialCardView. 
+         This SHOULD also satisfy AppCompatActivity as it inherits from AppCompat. -->
+    <style name="Theme.AdaptiveCopilot" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/color_neon_teal</item>
+        <item name="colorPrimaryVariant">@color/color_primary_gradient_end</item>
+        <item name="colorOnPrimary">@color/color_text_primary</item>
+
+        <item name="colorSecondary">@color/color_neon_teal_soft</item>
+        <item name="colorOnSecondary">@color/color_text_primary</item>
+
+        <item name="android:colorBackground">@color/color_background_primary</item>
+        <item name="android:windowBackground">@color/color_background_primary</item>
+
+        <item name="android:statusBarColor">@color/color_background_primary</item>
+        <item name="android:navigationBarColor">@color/color_background_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>
